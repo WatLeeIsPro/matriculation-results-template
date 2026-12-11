@@ -1,0 +1,16 @@
+{
+  "nameEn": "Example High School Class of 2027",
+  "nameZh": "示例高中 2027届",
+  "eyebrow": "Example High School · Class of 2027",
+  "pageTitleEn": "College Destinations",
+  "pageTitle": "大学去向总览",
+  "subtitleEn": "Fictional demonstration records",
+  "subtitle": "虚构示例记录",
+  "instagramUsername": "",
+  "instagramHandle": "",
+  "instagramUrl": "",
+  "postTimezone": "UTC",
+  "studentsPath": "schools/example-high-school-2027/data/students.json",
+  "rankingsPath": "data/college_rankings.json",
+  "assetsBasePath": "schools/example-high-school-2027"
+}

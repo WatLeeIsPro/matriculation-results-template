@@ -1,0 +1,4 @@
+# Optional but recommended for OCR preprocessing and Tesseract integration.
+# The pipeline also works on macOS with the built-in Apple Vision OCR helper.
+Pillow>=10.0
+pytesseract>=0.3.10

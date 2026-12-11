@@ -1,0 +1,125 @@
+.setup-shell {
+  max-width: 760px;
+  margin: var(--space-6) auto;
+}
+
+.setup-shell h1 {
+  margin-bottom: var(--space-5);
+}
+
+.setup-form,
+.setup-grid,
+.setup-records,
+.review-content,
+.review-fields {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.setup-grid {
+  grid-template-columns: minmax(0, 1fr) minmax(7rem, 10rem);
+}
+
+.setup-form label,
+.review-fields label {
+  display: grid;
+  gap: var(--space-1);
+  color: var(--ink);
+  font-weight: 600;
+  min-width: 0;
+}
+
+.setup-shell input:not([type="checkbox"]) {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface-strong);
+  color: var(--ink);
+  font: inherit;
+}
+
+.setup-actions,
+.review-card .review-check {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.setup-actions a,
+.setup-status {
+  color: var(--green);
+}
+
+.import-button {
+  min-height: 42px;
+  padding: 0 14px;
+  border: 1px solid var(--green);
+  border-radius: var(--radius);
+  background: var(--green);
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.import-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.setup-shell :focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.setup-status {
+  min-height: 1.35em;
+  overflow-wrap: anywhere;
+}
+
+.preview-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.preview-link[hidden] {
+  display: none;
+}
+
+.setup-records {
+  margin-bottom: var(--space-4);
+}
+
+.review-card {
+  margin: 0;
+  padding: var(--space-3);
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.review-card legend {
+  font-weight: 700;
+}
+
+.review-content {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  margin-top: var(--space-2);
+}
+
+.review-content img {
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 540px) {
+  .setup-grid,
+  .review-content {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

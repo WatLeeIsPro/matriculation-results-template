@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matriculation Results Directory</title>
+    <link rel="stylesheet" href="styles.css?v=language-1" />
+  </head>
+  <body>
+    <div class="dataset-bar" id="datasetBar">
+      <div class="dataset-inner">
+        <div class="dataset-copy">
+          <p class="dataset-kicker" data-i18n="dataset">Class results</p>
+          <p class="dataset-current" id="datasetCurrentLabel">Loading…</p>
+        </div>
+        <div class="dataset-actions">
+          <label class="dataset-select-wrap">
+            <span class="visually-hidden" data-i18n="classYear">Class year</span>
+            <select id="schoolSelect" aria-label="Class year" data-i18n-aria="classYear"></select>
+          </label>
+          <button class="ghost-button" type="button" popovertarget="searchPanel" data-i18n="search">Search</button>
+          <button id="rankingButton" class="ghost-button" type="button" aria-haspopup="dialog" aria-controls="rankingDialog" data-i18n="rankings">Rankings</button>
+        </div>
+        <div class="language-switch" role="group" aria-label="Language" data-i18n-aria="language">
+          <button type="button" data-language="en" lang="en" aria-pressed="true">English</button>
+          <button type="button" data-language="zh" lang="zh-CN" aria-pressed="false">中文</button>
+        </div>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+      <p class="eyebrow" id="pageEyebrow">Loading…</p>
+      <h1 id="pageTitle">College Destinations</h1>
+      <p class="subtitle" id="pageSubtitle">Loading class results…</p>
+      </div>
+    </header>
+
+    <section id="searchPanel" class="control-panel" popover aria-label="Search and sort" data-i18n-aria="searchSort">
+      <div class="popup-heading">
+        <h2 data-i18n="searchFilters">Search and filters</h2>
+        <button class="ghost-button popup-close" type="button" popovertarget="searchPanel" popovertargetaction="hide" aria-label="Close search" data-i18n-aria="closeSearch">&times;</button>
+      </div>
+      <div class="control-row">
+        <label class="search-box">
+          <span class="visually-hidden" data-i18n="search">Search</span>
+          <input id="searchInput" type="search" placeholder="Name, college, major, or rank" data-i18n-placeholder="searchHint" autocomplete="off" autofocus />
+        </label>
+
+        <label class="select-wrap">
+          <span data-i18n="sort">Sort by</span>
+          <select id="sortSelect">
+            <option value="lastName" data-i18n="lastName">Last name</option>
+            <option value="ranking" data-i18n="nationalRank">National university rank</option>
+            <option value="liberalArtsRanking" data-i18n="liberalArtsRank">Liberal arts college rank</option>
+            <option value="date" data-i18n="postDate" selected>Post date</option>
+          </select>
+        </label>
+
+        <button id="directionButton" class="icon-button" type="button" aria-label="Reverse sort order" data-i18n-aria="reverseSort">Newest first</button>
+        <button id="resetButton" class="ghost-button" type="button" data-i18n="reset">Reset</button>
+      </div>
+
+      <div id="filterChips" class="filter-chips" aria-label="Filters" data-i18n-aria="filters"></div>
+      <p id="searchCount" class="result-count search-count" role="status"></p>
+    </section>
+
+    <dialog id="rankingDialog" class="ranking-dialog" aria-labelledby="rankingTitle">
+      <div class="popup-heading">
+        <div>
+          <h2 id="rankingTitle" data-i18n="rankingBreakdown">U.S. News Rankings</h2>
+          <p id="rankingSummary" class="ranking-summary"></p>
+        </div>
+        <form method="dialog">
+          <button class="ghost-button popup-close" type="submit" aria-label="Close rankings" data-i18n-aria="closeRankings" autofocus>&times;</button>
+        </form>
+      </div>
+      <div id="rankingChart" class="ranking-chart"></div>
+    </dialog>
+
+    <main class="page-shell">
+      <p id="resultCount" class="result-count directory-count">Loading…</p>
+
+      <section id="studentList" class="student-list" aria-live="polite"></section>
+
+      <section id="emptyState" class="empty-state" hidden>
+        <h2 data-i18n="noResults">No results found</h2>
+        <p data-i18n="noResultsHint">Try a different search or remove a filter.</p>
+      </section>
+    </main>
+
+    <script src="app.js?v=language-1"></script>
+  </body>
+</html>

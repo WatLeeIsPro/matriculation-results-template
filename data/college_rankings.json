@@ -1,0 +1,18 @@
+[
+  {
+    "college_en": "Princeton University",
+    "usnews_ranking": 1,
+    "category": "National Universities",
+    "aliases": ["Princeton", "普林斯顿"],
+    "ranking_edition": 2026,
+    "ranking_source_url": "https://www.prnewswire.com/news-releases/us-news-announces-2026-best-colleges-rankings-302563669.html"
+  },
+  {
+    "college_en": "Amherst College",
+    "usnews_ranking": 2,
+    "category": "National Liberal Arts Colleges",
+    "aliases": ["Amherst", "阿默斯特"],
+    "ranking_edition": 2026,
+    "ranking_source_url": "https://www.prnewswire.com/news-releases/us-news-announces-2026-best-colleges-rankings-302563669.html"
+  }
+]

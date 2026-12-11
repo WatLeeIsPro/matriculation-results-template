@@ -1,0 +1,3 @@
+[build]
+  command = "node scripts/build_site.cjs"
+  publish = "dist"

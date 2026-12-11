@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Riley Demo",
+    "college_en": "Example Arts Institute",
+    "college_zh": "示例艺术学院",
+    "major_en": "Undecided",
+    "major_zh": "",
+    "post_date": "2026-12-01",
+    "post_link": "",
+    "source_image": "",
+    "athlete_commit": false,
+    "college_search_aliases": [
+      "示例艺术学院",
+      "Example Arts Institute"
+    ],
+    "usnews_ranking": null,
+    "ranking_category": null
+  },
+  {
+    "name": "Avery Example",
+    "college_en": "Princeton University",
+    "college_zh": "普林斯顿大学",
+    "major_en": "Economics",
+    "major_zh": "经济学",
+    "post_date": "2026-12-03",
+    "post_link": "",
+    "source_image": "",
+    "athlete_commit": false,
+    "college_search_aliases": [
+      "普林斯顿大学",
+      "Princeton University",
+      "Princeton",
+      "普林斯顿"
+    ],
+    "usnews_ranking": 1,
+    "ranking_category": "National Universities"
+  },
+  {
+    "name": "Quinn Sample",
+    "college_en": "Amherst College",
+    "college_zh": "阿默斯特学院",
+    "major_en": "Mathematics",
+    "major_zh": "数学",
+    "post_date": "2026-12-07",
+    "post_link": "",
+    "source_image": "",
+    "athlete_commit": true,
+    "college_search_aliases": [
+      "阿默斯特学院",
+      "Amherst College",
+      "Amherst",
+      "阿默斯特",
+      "安默斯特"
+    ],
+    "usnews_ranking": 2,
+    "ranking_category": "National Liberal Arts Colleges"
+  }
+]

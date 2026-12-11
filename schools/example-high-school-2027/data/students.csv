@@ -1,0 +1,4 @@
+name,college_en,college_zh,college_search_aliases,major_en,major_zh,athlete_commit,post_date,post_link,usnews_ranking,ranking_category,source_image
+Riley Demo,Example Arts Institute,示例艺术学院,"['示例艺术学院', 'Example Arts Institute']",Undecided,,False,2026-12-01,,,,
+Avery Example,Princeton University,普林斯顿大学,"['普林斯顿大学', 'Princeton University', 'Princeton', '普林斯顿']",Economics,经济学,False,2026-12-03,,1,National Universities,
+Quinn Sample,Amherst College,阿默斯特学院,"['阿默斯特学院', 'Amherst College', 'Amherst', '阿默斯特', '安默斯特']",Mathematics,数学,True,2026-12-07,,2,National Liberal Arts Colleges,

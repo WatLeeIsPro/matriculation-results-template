@@ -1,0 +1,4 @@
+name,college_en,college_zh,major_en,major_zh,athlete_commit,post_date,post_link,source_image,college_search_aliases
+Avery Example,Princeton University,普林斯顿大学,Economics,经济学,false,2026-12-03,,,Princeton|普林斯顿
+Quinn Sample,Amherst College,阿默斯特学院,Mathematics,数学,true,2026-12-07,,,Amherst|阿默斯特
+Riley Demo,Example Arts Institute,示例艺术学院,,,false,2026-12-01,,,

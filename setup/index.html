@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Matriculation Import</title>
+    <link rel="stylesheet" href="/preview/styles.css" />
+    <link rel="stylesheet" href="/setup/setup.css" />
+    <script src="/setup/setup.js" defer></script>
+  </head>
+  <body>
+    <div class="dataset-bar">
+      <div class="dataset-inner">
+        <p class="dataset-current">Matriculation Directory</p>
+        <a class="ghost-button preview-link" href="/preview/">Preview directory</a>
+      </div>
+    </div>
+    <main class="page-shell setup-shell">
+      <h1>Import announcements</h1>
+      <form id="importForm" class="setup-form" method="post" action="/api/import" autocomplete="off">
+        <label>
+          Instagram profile link
+          <input name="profile" type="url" placeholder="https://www.instagram.com/yourschooldecisions/" required />
+        </label>
+        <div class="setup-grid">
+          <label>
+            School name
+            <input name="name" type="text" maxlength="120" required />
+          </label>
+          <label>
+            Class year
+            <input name="year" type="number" min="2000" max="2099" required />
+          </label>
+        </div>
+        <div class="setup-grid">
+          <label>
+            Meta access token
+            <input name="token" type="password" autocomplete="off" spellcheck="false" />
+          </label>
+          <label>
+            Max posts
+            <input name="limit" type="number" min="1" max="50" value="12" required />
+          </label>
+        </div>
+        <div class="setup-actions">
+          <button class="import-button" type="submit">Import and parse</button>
+          <a href="https://developers.facebook.com/documentation/instagram-platform/instagram-api-with-instagram-login/get-started" target="_blank" rel="noopener noreferrer">Get a Meta token</a>
+        </div>
+      </form>
+      <p id="status" class="setup-status" role="status" aria-live="polite"></p>
+      <section id="review" hidden aria-labelledby="reviewTitle">
+        <h2 id="reviewTitle">Review announcements</h2>
+        <form id="reviewForm">
+          <div id="records" class="setup-records"></div>
+          <button class="import-button" type="submit">Save and build</button>
+        </form>
+        <p id="result" class="setup-status" role="status"></p>
+        <a class="ghost-button preview-link" id="openPreview" href="/preview/" hidden>Open updated directory</a>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "defaultSchool": "example-high-school-2027",
+  "schools": [
+    {
+      "id": "example-high-school-2027",
+      "configPath": "schools/example-high-school-2027/config.json"
+    }
+  ]
+}
